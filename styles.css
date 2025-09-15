@@ -1,0 +1,123 @@
+/* Fuentes románticas */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #ffe4e9, #ffc3d1);
+  color: #333;
+  overflow-x: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #ffe4e9, #ffc3d1);
+  color: #333;
+  overflow-x: hidden;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.proposal-section {
+  text-align: center;
+  padding: 40px 20px;
+  position: relative;
+}
+
+.hearts-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* background-image: none; */ /* O puedes comentar la línea original */
+  background-size: cover;
+  opacity: 0;
+  z-index: -1;
+}
+
+.question {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.5em;
+  color: #ff4d88;
+  margin-bottom: 20px;
+}
+
+.question-gif-container {
+  margin: 20px 0;
+}
+
+.question-gif {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.buttons-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.btn-wrapper {
+  flex: 1;
+  text-align: center;
+}
+
+.btn {
+  font-size: 1.2em;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.yes-btn {
+  background-color: #ff6b9d;
+  color: white;
+}
+
+.no-btn {
+  background-color: #ddd;
+  color: #333;
+  pointer-events: auto;
+  position: relative;
+  transition: top 0.3s ease, left 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.success-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.credits {
+  font-size: 0.9em;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #777;
+}
+
+.credits a {
+  color: #ff6b9d;
+  text-decoration: none;
+}
